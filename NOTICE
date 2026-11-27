@@ -1,0 +1,4 @@
+This entry ships a UPX-packed oxipng 9.1.5 binary.
+oxipng is MIT licensed, (C) Josh M. Cypy and oxipng contributors, https://github.com/oxipng/oxipng
+Its compression uses libdeflate (MIT, (C) Eric Biggers) and the -Z flag uses zopfli (Apache 2.0, (C) Google).
+UPX is (C) 1996-2024 the UPX team, GNU GPLv2+ with linking exception, https://github.com/upx/upx
